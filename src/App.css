@@ -1,0 +1,165 @@
+
+:root {
+	--bg: #f7f7f8;
+	--card: #ffffff;
+	--text: #111827;
+	--muted: #6b7280;
+	--border: #e5e7eb;
+}
+
+body {
+	background: var(--bg);
+	color: var(--text);
+}
+
+.app-shell {
+	min-height: 100vh;
+	padding: 24px;
+}
+
+.app-header {
+	max-width: 1100px;
+	margin: 0 auto 16px;
+}
+
+.app-title {
+	font-size: 28px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	margin: 0;
+}
+
+.app-subtitle {
+	margin: 6px 0 0;
+	color: var(--muted);
+	font-size: 14px;
+}
+
+.app-main {
+	max-width: 1100px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 16px;
+}
+
+@media (min-width: 920px) {
+	.app-main {
+		grid-template-columns: 1.35fr 0.65fr;
+		align-items: start;
+	}
+}
+
+.card {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	padding: 16px;
+}
+
+.section-header {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.section-title {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.section-meta {
+	color: var(--muted);
+	font-size: 12px;
+}
+
+.input {
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px solid var(--border);
+	border-radius: 10px;
+	outline: none;
+	background: #fff;
+	font-size: 14px;
+}
+
+.input:focus {
+	border-color: #cbd5e1;
+}
+
+.course-grid {
+	margin-top: 12px;
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 12px;
+}
+
+@media (min-width: 720px) {
+	.course-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.course-card {
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	padding: 14px;
+}
+
+.course-title {
+	margin: 0;
+	font-size: 15px;
+	font-weight: 700;
+}
+
+.course-category {
+	margin-top: 6px;
+	display: inline-block;
+	font-size: 12px;
+	color: #374151;
+	background: #f3f4f6;
+	border: 1px solid var(--border);
+	padding: 3px 8px;
+	border-radius: 999px;
+}
+
+.course-description {
+	margin: 10px 0 0;
+	color: var(--muted);
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+.empty-state {
+	margin-top: 12px;
+	color: var(--muted);
+	font-size: 14px;
+}
+
+.quote {
+	font-size: 14px;
+	line-height: 1.5;
+	margin: 0;
+}
+
+.quote-author {
+	margin-top: 10px;
+	color: var(--muted);
+	font-size: 13px;
+}
+
+.hint {
+	color: var(--muted);
+	font-size: 13px;
+	margin: 0;
+}
+
+.error {
+	color: #b91c1c;
+	font-size: 13px;
+	margin: 0;
+}
+
